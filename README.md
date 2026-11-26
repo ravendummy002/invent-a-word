@@ -12,7 +12,7 @@ One invented word we need: snackcident (n.) — the accidental eating of an enti
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (110 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (113 characters, one line, deterministic).
 
 ---
 
